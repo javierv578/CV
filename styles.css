@@ -20,29 +20,29 @@
    -------------------------------------------------------------------------- */
 :root {
   /* Color — fondo oscuro limpio, neutro */
-  --bg: #101317;
-  --bg-elevated: #14181e;
-  --surface: #1b2027;
-  --surface-hover: #202631;
-  --border: #262c35;
-  --border-soft: #1e232b;
+  --bg: #ffffff;
+  --bg-elevated: #ffffff;
+  --surface: #f1f4f9;
+  --surface-hover: #e8eefb;
+  --border: #dbe1ea;
+  --border-soft: #e7ebf1;
 
-  --text: #eef1f4;
-  --text-secondary: #a7afba;
-  --text-muted: #6b7280;
+  --text: #111827;
+  --text-secondary: #374151;
+  --text-muted: #55606e;
 
   /* Acento principal: "tally light" — se usa con moderación */
-  --accent: #ff5a36;
-  --accent-soft: rgba(255, 90, 54, 0.12);
-  --accent-strong: #ff744f;
+  --accent: #1d4ed8;
+  --accent-soft: rgba(29, 78, 216, 0.1);
+  --accent-strong: #163da8;
 
   /* Acento secundario: enlaces / información institucional */
-  --accent-2: #4c9aff;
-  --accent-2-soft: rgba(76, 154, 255, 0.12);
+  --accent-2: #1d4ed8;
+  --accent-2-soft: rgba(29, 78, 216, 0.06);
 
   /* Tipografía */
-  --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   /* Espaciado */
@@ -81,9 +81,6 @@ html {
 body {
   margin: 0;
   background-color: var(--bg);
-  background-image:
-    radial-gradient(circle at 12% 8%, rgba(255, 90, 54, 0.06), transparent 40%),
-    radial-gradient(circle at 88% 92%, rgba(76, 154, 255, 0.05), transparent 45%);
   color: var(--text);
   font-family: var(--font-body);
   font-size: 16px;
@@ -273,7 +270,7 @@ button {
   inset: 0 0 auto 0;
   height: var(--navbar-height);
   z-index: 100;
-  background: rgba(16, 19, 23, 0.72);
+  background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(14px) saturate(140%);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
   border-bottom: 1px solid var(--border-soft);
@@ -323,8 +320,7 @@ button {
   border-radius: 50%;
   background: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-soft);
-  animation: pulse 2.4s ease-in-out infinite;
-}
+  }
 
 .nav__list {
   display: flex;
@@ -468,8 +464,7 @@ button {
   height: 7px;
   border-radius: 50%;
   background: var(--accent);
-  animation: pulse 2.4s ease-in-out infinite;
-}
+  }
 
 .press-card figcaption {
   margin-top: var(--space-sm);
@@ -931,7 +926,7 @@ button {
 
 .linkedin-block__cta:hover,
 .linkedin-block__cta:focus-visible {
-  background: #6fb0ff;
+  background: var(--accent-strong);
   text-decoration: none;
   transform: translateY(-2px);
 }
@@ -977,51 +972,6 @@ button {
   text-align: center;
   margin-top: var(--space-sm);
   font-size: 0.78rem !important;
-}
-
-/* --------------------------------------------------------------------------
-   8. ANIMACIONES
-   -------------------------------------------------------------------------- */
-@keyframes pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 90, 54, 0.5); }
-  50% { box-shadow: 0 0 0 5px rgba(255, 90, 54, 0); }
-}
-
-.reveal {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
-}
-
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.section.is-active {
-  animation: section-in 0.5s var(--ease);
-}
-
-@keyframes section-in {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  .reveal,
-  .section.is-active,
-  .brand__dot,
-  .press-card__dot,
-  .card,
-  .project-card {
-    animation: none !important;
-    transition: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
 }
 
 /* --------------------------------------------------------------------------
@@ -1123,3 +1073,97 @@ button {
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* 10. Bloques, jerarquía y movimiento */
+body { overflow-x: clip; }
+.section, .section.is-active { display: block; padding: var(--space-lg) 0; scroll-margin-top: var(--navbar-height); }
+#home { padding-top: calc(var(--navbar-height) + var(--space-lg)); }
+.hero__name { font-size: clamp(2.8rem, 6.5vw, 5.2rem); letter-spacing: -0.035em; }
+.hero__name .line { display: block; }
+.line--grad { color: var(--accent); }
+.btn { background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 0.8rem 1.4rem; font-weight: 600; margin-bottom: var(--space-md); }
+.page-head { background: var(--accent); border: 0; border-radius: var(--radius-lg); padding: var(--space-lg); }
+.page-head h2, .page-head p, .page-head .eyebrow, .page-head li, .page-head li span { color: #fff; }
+.page-head .eyebrow__bar { background: #fff; }
+.card-grid { grid-template-columns: repeat(6, 1fr); }
+.card-grid > * { grid-column: span 2; }
+#cnn .card:nth-child(n+4), #metro .card:nth-child(n+4) { grid-column: span 3; }
+.hero > *, .card-grid > *, .project-grid > *, .video-grid > *, .media-showcase-grid > * { min-width: 0; }
+.video-grid > :only-child { grid-column: 1 / -1; }
+.sensa { margin-top: var(--space-md); }
+.sensa__frame { display: grid; place-items: center; min-height: 180px; background: #130622; border-radius: var(--radius-md); overflow: hidden; }
+.sensa__frame .btn { margin: 0; }
+.sensa__frame iframe { width: 100%; height: min(75vh, 720px); border: 0; }
+.instagram-media { width: 100%; }
+.reveal { opacity: 0; translate: -48px 0; transition: opacity 0.45s var(--ease), translate 0.45s var(--ease), transform 0.25s var(--ease); }
+.reveal.from-right { translate: 48px 0; }
+.reveal.is-visible { opacity: 1; translate: 0 0; }
+@media (max-width: 860px) {
+  .card-grid > *, #cnn .card:nth-child(n+4), #metro .card:nth-child(n+4) { grid-column: 1 / -1; }
+  .video-grid, .media-showcase-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero__content { order: -1; }
+  .hero__profile { max-width: 220px; }
+  .page-head { padding: var(--space-md); }
+}
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; translate: none !important; transition: none; } }
+
+
+/* 12. Tema playa nocturna: mar profundo y arena */
+@media screen {
+  :root { --bg: #0d1f26; --bg-elevated: #122a32; --surface: #16323b; --surface-hover: #1d3f49; --border: #2f525a; --border-soft: #1f3d46;
+    --text: #f3ead9; --text-secondary: #d6cdbb; --text-muted: #a9b3ac; --accent: #e0c293; --accent-strong: #f0d9b0; --accent-2: #e0c293;
+    --accent-soft: rgba(224, 194, 147, 0.16); --accent-2-soft: rgba(224, 194, 147, 0.08); }
+  .navbar { background: rgba(13, 31, 38, 0.92); }
+  .btn, .linkedin-block__cta, .linkedin-block__cta:hover { background: var(--accent); color: #0d1f26; }
+  .page-head { background: #1b4a52; }
+  .sensa { margin-top: var(--space-md); }
+.sensa__frame { background: #08161b; }
+
+  /* 13. Animaciones */
+  .hero__name .line { animation: slide-left 0.9s var(--ease) both; }
+  .hero__name .line + .line { animation-name: slide-right; animation-delay: 0.2s; }
+  .press-card__frame { animation: float 6s ease-in-out infinite; }
+  .press-card__dot, .brand__dot { animation: blink 1.8s ease-in-out infinite; }
+  .reveal { translate: -110px 0; transition-duration: 0.8s, 0.8s, 0.25s; }
+  .reveal.from-right { translate: 110px 0; }
+  .reveal.is-visible { translate: 0 0; }
+  .card:hover, .project-card:hover, .stat-box:hover { transform: translateY(-6px); box-shadow: 0 16px 30px -16px #0b0f16; }
+  .stat-box { transition: transform 0.25s var(--ease), box-shadow 0.25s; }
+  .chip { transition: translate 0.2s var(--ease), background-color 0.2s; }
+  .chip:hover { translate: 0 -4px; background: var(--surface-hover); }
+  .page-head { position: relative; overflow: hidden; }
+  .page-head::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,0.1) 50%, transparent 65%); translate: -100% 0; animation: sweep 6s ease-in-out infinite; }
+}
+@keyframes slide-left { from { opacity: 0; translate: -120px 0; } }
+@keyframes slide-right { from { opacity: 0; translate: 120px 0; } }
+@keyframes float { 50% { translate: 0 -12px; } }
+@keyframes blink { 50% { opacity: 0.3; } }
+@keyframes sweep { 55%, 100% { translate: 100% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero__name .line, .press-card__frame, .press-card__dot, .brand__dot, .page-head::after { animation: none !important; }
+  .reveal { translate: none !important; }
+}
+
+/* 14. Negro elegante: arena y serif */
+:root { --font-display: 'Cormorant Garamond', Georgia, serif; --font-mono: 'Instrument Sans', system-ui, sans-serif; }
+@media screen {
+  :root { --bg: #000000; --bg-elevated: #0b0b0b; --surface: #0f0f0f; --surface-hover: #171717; --border: #2b2822; --border-soft: #1d1b18;
+    --text: #f5f0e6; --text-secondary: #cbc5b9; --text-muted: #99948a; --accent: #d8bd8a; --accent-strong: #ead4a8; --accent-2: #d8bd8a;
+    --accent-soft: rgba(216, 189, 138, 0.14); --accent-2-soft: rgba(216, 189, 138, 0.06); }
+  .navbar { background: rgba(0, 0, 0, 0.92); }
+  .btn, .linkedin-block__cta, .linkedin-block__cta:hover { color: #000; }
+  .page-head { background: #0b0b0b; border: 1px solid #57492f; border-radius: 6px; }
+  .page-head h2, .page-head .eyebrow { color: var(--accent); }
+  .page-head p, .page-head li, .page-head li span { color: var(--text); }
+  .page-head .eyebrow__bar { background: var(--accent); }
+  .sensa__frame { background: #080808; }
+  .card, .project-card, .stat-box, .media-card, .video-card, .academic-card, .media-block, .press-card__frame { border-radius: 6px; }
+  .card:hover, .project-card:hover, .stat-box:hover, .media-card:hover { border-color: var(--accent); }
+}
+.hero__name { font-size: clamp(3.2rem, 8vw, 6.6rem); font-weight: 500; letter-spacing: -0.01em; line-height: 0.95; }
+.line--grad { font-style: italic; }
+.page-head h2 { font-size: clamp(2.8rem, 7vw, 5rem); font-weight: 500; letter-spacing: 0; }
+.subsection-title, .linkedin-block__text h2 { font-size: 2.1rem; font-weight: 600; }
+.card h3, .project-card h4, .media-card__title, .academic-card h3, .sensa h3 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; letter-spacing: 0; }
+.stat-box__number { font-family: var(--font-display); font-size: 3.6rem; font-weight: 600; }
+.hero__role { font-family: var(--font-display); font-style: italic; font-size: 1.5rem; }

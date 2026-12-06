@@ -13,8 +13,12 @@
      ============================================================ -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
 
+<meta property="og:title" content="Javier Vera Araneda | Periodista">
+<meta property="og:description" content="Experiencia en CNN Chile y Metro de Santiago.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Javier Ignacio Vera Araneda", "jobTitle": "Periodista", "email": "mailto:Javierv578@gmail.com", "alumniOf": "Universidad Autónoma de Chile", "sameAs": ["https://www.linkedin.com/in/javierveraaraneda/"]}</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,25 +40,25 @@
     </a>
 
     <nav class="nav" id="primaryNav" aria-label="Navegación principal">
-      <ul class="nav__list" role="tablist">
-        <li role="presentation">
-          <button class="nav__link is-active" data-target="home" role="tab" aria-selected="true" aria-controls="home">Acerca de mí
+      <ul class="nav__list">
+        <li>
+          <button class="nav__link is-active" data-target="home">Acerca de mí
           </button>
         </li>
-        <li role="presentation">
-          <button class="nav__link" data-target="cnn" role="tab" aria-selected="false" aria-controls="cnn">CNN Chile
+        <li>
+          <button class="nav__link" data-target="cnn">CNN Chile
           </button>
         </li>
-        <li role="presentation">
-          <button class="nav__link" data-target="metro" role="tab" aria-selected="false" aria-controls="metro">Metro de Santiago
+        <li>
+          <button class="nav__link" data-target="metro">Metro de Santiago
           </button>
         </li>
-        <li role="presentation">
-          <button class="nav__link" data-target="faro" role="tab" aria-selected="false" aria-controls="faro">Faro Interno
+        <li>
+          <button class="nav__link" data-target="faro">Faro Interno
           </button>
         </li>
-        <li role="presentation">
-          <button class="nav__link" data-target="academia" role="tab" aria-selected="false" aria-controls="academia">Exp. Académica
+        <li>
+          <button class="nav__link" data-target="academia">Exp. Académica
           </button>
         </li>
       </ul>
@@ -67,6 +71,8 @@
   </div>
 </header>
 
+<div class="progress" aria-hidden="true"></div>
+
 <main id="main">
 
   <!-- ============================================================
@@ -78,7 +84,6 @@
       <div class="hero__profile reveal">
         <figure class="press-card">
           <div class="press-card__frame">
-            <!-- REEMPLAZAR: foto de perfil principal -->
             <img src="https://i.imgur.com/jmgJA7p.jpeg" alt="Javier Vera Araneda, periodista en CNN Chile" loading="eager">
             <span class="press-card__tally" aria-hidden="true"><span class="press-card__dot"></span> ON AIR</span>
           </div>
@@ -89,9 +94,9 @@
       <div class="hero__content">
         <p class="eyebrow reveal"><span class="eyebrow__bar"></span>Portafolio profesional</p>
 
-        <h1 id="home-title" class="hero__name reveal">Javier Ignacio<br>Vera Araneda</h1>
+        <h1 id="home-title" class="hero__name reveal"><span class="line">Javier Ignacio</span> <span class="line line--grad">Vera Araneda</span></h1>
 
-        <p class="hero__role reveal">Periodista &mdash; Comunicación Corporativa, Estratégica, Medios de Comunicación y Medios Digitales</p>
+        <p class="hero__role reveal">Medios de comunicación tradicionales y digitales, comunicación interna y externa, marketing, gestión de medios, manejo de redes sociales y aprendizaje continuo</p>
 
         <!-- Datos de contacto -->
         <ul class="contact-list reveal">
@@ -101,24 +106,19 @@
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <!-- REEMPLAZAR: correo de contacto -->
             <a href="mailto:Javierv578@gmail.com">Javierv578@gmail.com</a>
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-            <!-- REEMPLAZAR: teléfono de contacto -->
             <a href="tel:+56930627608">+56 9 3062 7608</a>
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 10.5v6M7.5 7.7v.01M12 16.5v-3.7c0-1.4 1-2.3 2.2-2.3 1.2 0 2.3.9 2.3 2.3v3.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <!-- REEMPLAZAR: enlace de LinkedIn -->
             <a href="https://www.linkedin.com/in/javierveraaraneda/" target="_blank" rel="noopener noreferrer">linkedin.com/in/javierveraaraneda</a>
           </li>
         </ul>
 
-        <p class="hero__summary reveal">
-          Periodista con trayectoria comprobada liderando iniciativas de comunicación corporativa, periodismo de investigación, comunicación interna, relaciones públicas y gestión de comunidades digitales. En CNN Chile desarrollé contenido periodístico y estratégico para CNN Chile Radio (distribuido a 170 radios a nivel nacional) y producción en <em>Regiones al Aire</em>. En Metro de Santiago lideré la reactivación de Viva Engage (+2.000 visitantes únicos y récord de publicaciones diarias), producción multiplataforma y entrevistas a la alta dirección. Aporto rigor periodístico, visión estratégica, manejo de crisis y alto desempeño bajo presión.
-        </p>
+        <p class="hero__summary reveal">Periodista con experiencia en CNN Chile y Metro de Santiago. Produzco contenido para radio, web, video y canales internos, con foco en rigor, trabajo bajo presión y resultados medibles.</p>
 
         <div class="reveal">
           <p class="block-label">Skills &amp; herramientas</p>
@@ -160,7 +160,6 @@
       </header>
 
       <div class="media-block reveal">
-        <!-- REEMPLAZAR: foto de apoyo CNN Chile -->
         <img src="https://i.imgur.com/jmgJA7p.jpeg" alt="Javier Vera Araneda en labores periodísticas y de producción para CNN Chile" loading="lazy">
         <p class="media-block__caption">Javier Vera Araneda en labores periodísticas y de producción para CNN Chile.</p>
       </div>
@@ -177,31 +176,31 @@
         <article class="card reveal">
           <p class="card__tag">Radio</p>
           <h3>CNN Chile Radio</h3>
-          <p>Redacción de notas periodísticas para la señal distribuida a 170 emisoras a nivel nacional, con adaptación a formato web para Radios Regionales.</p>
+          <p>Redacté notas para una señal distribuida a 170 emisoras y las adapté al formato web de Radios Regionales.</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Producción audiovisual</p>
           <h3>Regiones al Aire</h3>
-          <p>Edición de apoyos audiovisuales y gráficos para el programa <em>Regiones al Aire</em>.</p>
+          <p>Edité apoyos audiovisuales y gráficos para el programa.</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Coberturas especiales</p>
-          <h3>Prensa en terreno y bajo presión</h3>
-          <p>Cobertura en tiempo real de un sistema frontal a nivel nacional bajo alta presión, incendio en la Estación Santa Isabel y entrevista al hijo del expresidente Patricio Aylwin.</p>
+          <h3>Coberturas bajo presión</h3>
+          <p>Cubrí en tiempo real un sistema frontal nacional y el incendio en la Estación Santa Isabel; entrevisté al hijo del expresidente Patricio Aylwin.</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Temáticas cubiertas</p>
-          <h3>Policial, deportes, actualidad y magazine</h3>
-          <p>Cobertura periodística diversa según la contingencia y la pauta regional.</p>
+          <h3>Cobertura multitemática</h3>
+          <p>Reporteé temas policiales, deportivos, de actualidad y magazine según la pauta regional.</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Estrategia digital</p>
-          <h3>Redes sociales y análisis de métricas</h3>
-          <p>Gestión de redes sociales del área, diseño de piezas gráficas y análisis de métricas para optimizar el alcance de los contenidos.</p>
+          <h3>Redes sociales y métricas</h3>
+          <p>Gestioné las redes del área, diseñé piezas gráficas y analicé métricas para optimizar el alcance.</p>
         </article>
 
       </div>
@@ -216,7 +215,6 @@
           <h4 class="media-card__title">Notas para Radios Regionales</h4>
           <p class="media-card__desc">Recopilación de notas despachadas para la red de emisoras a nivel nacional.</p>
           <div class="media-card__embed">
-            <!-- REEMPLAZAR: widget de SoundCloud (playlist) -->
             <iframe width="100%" height="350" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2301767337&color=%23ff5a36&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
           </div>
         </article>
@@ -224,29 +222,25 @@
         <article class="media-card reveal">
           <p class="media-card__tag">Redacción web &middot; radiosregionales.cl</p>
           <h4 class="media-card__title">Tres islas fronterizas son parte de "Se busca dueño"</h4>
-          <!-- REEMPLAZAR: enlace a la nota completa -->
           <a class="media-card__link" href="https://radiosregionales.cl/tres-islas-fronterizas-son-parte-de-se-busca-dueno" target="_blank" rel="noopener noreferrer">Leer nota completa en radiosregionales.cl →</a>
         </article>
 
         <article class="media-card reveal">
           <p class="media-card__tag">Redacción web &middot; radiosregionales.cl</p>
           <h4 class="media-card__title">Detienen a mujer por incitar magnicidio</h4>
-          <!-- REEMPLAZAR: enlace a la nota completa -->
           <a class="media-card__link" href="https://radiosregionales.cl/actualidad/policial/haganle-un-charlie-kirk-detienen-a-mujer-por-incitar-magnicidio-contra" target="_blank" rel="noopener noreferrer">Leer nota completa en radiosregionales.cl →</a>
         </article>
 
         <article class="media-card reveal">
           <p class="media-card__tag">Redacción web &middot; radiosregionales.cl</p>
           <h4 class="media-card__title">Reagendaron formalización a secta Cahuala</h4>
-          <!-- REEMPLAZAR: enlace a la nota completa -->
           <a class="media-card__link" href="https://radiosregionales.cl/reagendaron-nuevamente-la-formalizacion-de-cargos-a-la-secta-cahuala" target="_blank" rel="noopener noreferrer">Leer nota completa en radiosregionales.cl →</a>
         </article>
 
         <article class="media-card media-card--instagram reveal">
           <p class="media-card__tag">Redes Sociales &middot; Instagram</p>
           <div class="media-card__embed media-card__embed--instagram">
-            <!-- REEMPLAZAR: embed nativo de Instagram (carrusel funcional) -->
-            <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/Db89CG2Dwi1/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"><div style="padding:16px;"> <a href="https://www.instagram.com/p/Db89CG2Dwi1/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank"> <div style=" display: flex; flex-direction: row; align-items: center;"> <div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"></div></div></div><div style="padding: 19% 0;"></div> <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top: 8px;"> <div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">Ver esta publicación en Instagram</div></div><div style="padding: 12.5% 0;"></div> <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;"><div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"></div> <div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"></div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"></div></div><div style="margin-left: 8px;"> <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"></div> <div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left: auto;"> <div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"></div> <div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"></div> <div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"></div></div></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;"></div></div></a><p style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;"><a href="https://www.instagram.com/p/Db89CG2Dwi1/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;" target="_blank">Una publicación compartida por Radios Regionales (@radiosregionales.cl)</a></p></div></blockquote>
+            <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/Db89CG2Dwi1/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Db89CG2Dwi1/" target="_blank" rel="noopener noreferrer">Ver publicación en Instagram</a></blockquote>
           </div>
         </article>
 
@@ -260,7 +254,6 @@
           <p class="video-card__title">Sistema Frontal — Regiones al Aire</p>
           <p>Mi rol: Producción, imágenes de fondo, apoyo de información al conductor, gestión de la web de Radios Regionales y locución de nota en vivo (min 5:20:06).</p>
           <div class="video-card__frame">
-            <!-- REEMPLAZAR: iframe de YouTube -->
             <iframe src="https://www.youtube.com/embed/Mdl3OKvXDAE" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" title="Sistema Frontal — Regiones al Aire"></iframe>
           </div>
         </article>
@@ -288,7 +281,6 @@
       </header>
 
       <div class="media-block reveal">
-        <!-- REEMPLAZAR: foto en terreno Metro de Santiago -->
         <img src="https://i.imgur.com/x0yxKTl.jpeg" alt="Javier Vera Araneda en terreno y operaciones de Metro de Santiago" loading="lazy">
         <p class="media-block__caption">Javier Vera Araneda en terreno y operaciones de Metro de Santiago.</p>
       </div>
@@ -313,32 +305,32 @@
 
         <article class="card reveal">
           <p class="card__tag">Viva Engage</p>
-          <h3>Plan de reactivación de la red interna</h3>
-          <p>Diseño y ejecución del plan de reactivación de la red social interna Viva Engage, con capacitación a 15 subgerencias y récord histórico de participación.</p>
+          <h3>Reactivación de Viva Engage</h3>
+          <p>Diseñé y ejecuté el plan de reactivación, capacité a 15 subgerencias y logré un récord histórico de participación.</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Community Manager</p>
           <h3>Andén en Línea</h3>
-          <p>Redacción, edición y gestión como Community Manager de notas ubicadas entre las más leídas de la plataforma.</p>
+          <p>Redacté, edité y gestioné como Community Manager notas ubicadas entre las más leídas de la plataforma.</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Cobertura en terreno</p>
           <h3>Operaciones e hitos de red</h3>
-          <p>Pruebas de puertas de andén en Línea 1, encuentro de túneles de Línea 7 (Pique PC-17) y operativo especial Lollapalooza 2026.</p>
+          <p>Cubrí las pruebas de puertas de andén en Línea 1, el encuentro de túneles de Línea 7 (Pique PC-17) y el operativo Lollapalooza 2026.</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Alta dirección</p>
-          <h3>Entrevistas institucionales</h3>
-          <p>Entrevistas a Guillermo Muñoz (Presidente del Directorio) y Felipe Bravo (Gerente General).</p>
+          <h3>Entrevistas a la alta dirección</h3>
+          <p>Entrevisté a Guillermo Muñoz (Presidente del Directorio) y Felipe Bravo (Gerente General).</p>
         </article>
 
         <article class="card reveal">
           <p class="card__tag">Contenido estratégico</p>
           <h3>Guiones y sostenibilidad</h3>
-          <p>Producción de guiones audiovisuales para la Noche de la Igualdad y el Día del Practicante, además de piezas sobre sostenibilidad y economía circular.</p>
+          <p>Produje guiones para la Noche de la Igualdad y el Día del Practicante, además de piezas sobre sostenibilidad y economía circular.</p>
         </article>
 
       </div>
@@ -350,7 +342,6 @@
         <article class="video-card reveal">
           <p class="video-card__title">MetroXLolla2026</p>
           <div class="video-card__frame">
-            <!-- REEMPLAZAR: iframe de YouTube (no listado), Vimeo o <video> con MP4 -->
             <iframe src="https://player.vimeo.com/video/1218688098" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="MetroXLolla2026"></iframe>
           </div>
         </article>
@@ -358,7 +349,6 @@
         <article class="video-card reveal">
           <p class="video-card__title">Día del Practicante</p>
           <div class="video-card__frame">
-            <!-- REEMPLAZAR: iframe de YouTube (no listado), Vimeo o <video> con MP4 -->
             <iframe src="https://player.vimeo.com/video/1218690657" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Día del Practicante"></iframe>
           </div>
         </article>
@@ -385,17 +375,17 @@
         <article class="card">
           <p class="card__tag">Estrategia y marca</p>
           <h3>Rebranding institucional</h3>
-          <p>Dirección estratégica de contenidos y ejecución del rebranding institucional del centro.</p>
+          <p>Dirigí la estrategia de contenidos y ejecuté el rebranding del centro.</p>
         </article>
         <article class="card">
           <p class="card__tag">Redes y métricas</p>
           <h3>Gestión digital integral</h3>
-          <p>Manejo integral de redes sociales y análisis continuo de métricas digitales.</p>
+          <p>Administré las redes sociales y analicé de forma continua las métricas digitales.</p>
         </article>
         <article class="card">
           <p class="card__tag">Liderazgo</p>
-          <h3>Equipos y representación de marca</h3>
-          <p>Liderazgo de equipos y representación de la marca en ferias vocacionales.</p>
+          <h3>Equipos y representación</h3>
+          <p>Lideré equipos y representé la marca en ferias vocacionales.</p>
         </article>
       </div>
 
@@ -406,14 +396,12 @@
         <article class="project-card reveal">
           <p class="project-card__type">Plataforma Principal</p>
           <h4>Sitio Web Oficial Faro Interno</h4>
-          <!-- REEMPLAZAR: enlace al sitio web -->
           <a class="project-card__link" href="https://www.farointerno.cl/" target="_blank" rel="noopener noreferrer">Visitar sitio web →</a>
         </article>
 
         <article class="project-card reveal">
           <p class="project-card__type">Gestión de Comunidades</p>
           <h4>Perfil de Instagram</h4>
-          <!-- REEMPLAZAR: enlace al perfil de Instagram -->
           <a class="project-card__link" href="https://www.instagram.com/farointerno/" target="_blank" rel="noopener noreferrer">Ver perfil →</a>
         </article>
 
@@ -449,65 +437,15 @@
         </div>
       </article>
 
-      <h3 class="subsection-title reveal">Proyectos periodísticos adicionales</h3>
+      <article class="video-card sensa reveal">
+        <h3>Sensastreaming: proyecto de título</h3>
+        <p>Plataforma de documentales, juicios y entrevistas, realizada por estudiantes de Periodismo de la Universidad Autónoma de Chile.</p>
+        <div class="sensa__frame" data-src="https://sensastreaming.github.io/aarea68/">
+          <button class="btn" type="button">Explorar el sitio aquí</button>
+        </div>
+        <a href="https://sensastreaming.github.io/aarea68/" target="_blank" rel="noopener noreferrer">Abrir en pantalla completa</a>
+      </article>
 
-      <div class="project-grid">
-
-        <article class="project-card reveal">
-          <p class="project-card__type">Reportaje de investigación</p>
-          <h4>Entre muertos y pistolas <span class="project-card__sub">(Narco funerales)</span></h4>
-          <ul class="source-list">
-            <li>Delegada Presidencial RM</li>
-            <li>Alcalde de Macul</li>
-            <li>Funeraria Iván Martínez</li>
-          </ul>
-          <!-- REEMPLAZAR: enlace al reportaje / video -->
-          <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">Ver reportaje →</a>
-        </article>
-
-        <article class="project-card reveal">
-          <p class="project-card__type">Reportaje</p>
-          <h4>Entre el deporte y el desgaste</h4>
-          <p class="project-card__desc">Gimnasio Municipal de Rancagua.</p>
-          <ul class="source-list">
-            <li>IND</li>
-            <li>Seleccionado nacional</li>
-          </ul>
-          <!-- REEMPLAZAR: enlace al reportaje / video -->
-          <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">Ver reportaje →</a>
-        </article>
-
-        <article class="project-card reveal">
-          <p class="project-card__type">Reportaje e investigación audiovisual</p>
-          <h4>¿Becas o un privilegio?</h4>
-          <p class="project-card__desc">Investigación sobre la Beca Indígena.</p>
-          <!-- REEMPLAZAR: enlace al reportaje / video -->
-          <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">Ver reportaje →</a>
-        </article>
-
-        <article class="project-card reveal">
-          <p class="project-card__type">Entrevistas audiovisuales</p>
-          <h4>Voces destacadas</h4>
-          <ul class="source-list">
-            <li>Sebastián Sichel &mdash; Candidatura Alcaldía de Ñuñoa</li>
-            <li>Patricia Soto &mdash; Primera sudamericana en la cima del Everest</li>
-          </ul>
-          <!-- REEMPLAZAR: enlace a la entrevista / video -->
-          <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">Ver entrevista →</a>
-        </article>
-
-        <article class="project-card reveal">
-          <p class="project-card__type">Puntos de prensa</p>
-          <h4>Cobertura oficial</h4>
-          <ul class="source-list">
-            <li>Ximena Aguilera &mdash; Ministra de Salud</li>
-            <li>Selección Chilena &mdash; Claudio Bravo / Víctor Dávila</li>
-          </ul>
-          <!-- REEMPLAZAR: enlace a la nota / video -->
-          <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">Ver cobertura →</a>
-        </article>
-
-      </div>
 
     </div>
   </section>
@@ -528,7 +466,6 @@
       <h2 id="linkedin-title">Javier Vera Araneda en LinkedIn</h2>
       <p>Trayectoria, referencias y actualizaciones profesionales en tiempo real.</p>
     </div>
-    <!-- REEMPLAZAR: enlace de LinkedIn -->
     <a class="linkedin-block__cta" href="https://www.linkedin.com/in/javierveraaraneda/" target="_blank" rel="noopener noreferrer">
       Ver perfil completo →
     </a>
